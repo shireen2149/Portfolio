@@ -1,4 +1,4 @@
-# Welcome to your Lovable project
+# Welcome to my portfolio
 
 ## Project info
 
@@ -11,8 +11,6 @@
 ## How can I edit this code?
 
 There are several ways of editing your application.
-
-**Use Lovable**
 
 <<<<<<< HEAD
 Simply visit the [Lovable Project](https://lovable.dev/projects/f6030317-fd25-491a-906f-d2456962c831) and start prompting.
@@ -83,3 +81,4 @@ Yes, you can!
 To connect a domain, navigate to Project > Settings > Domains and click Connect Domain.
 
 Read more here: [Setting up a custom domain](https://docs.lovable.dev/tips-tricks/custom-domain#step-by-step-guide)
+
